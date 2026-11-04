@@ -1,19 +1,21 @@
 # CQD New Gen, open cleaning data
 
-CQD New Gen is the trusted global community and home of cleaning. We run a free
-marketplace for cleaning jobs and hiring across 136 markets, and we publish open,
-public data about the cleaning sector so the whole industry can build on it.
+CQD New Gen is the AI operating system for commercial cleaning contractors. We
+help contractors find the work, quote for it, run it and prove it, and we
+publish open, public data about the commercial cleaning sector so the whole
+industry can build on it.
 
 Website: [www.cqdnewgen.ai](https://www.cqdnewgen.ai)
 
 This repository is the public index of the open data and public resources we
-maintain. Everything linked here is free to read right now.
+maintain. Everything linked here is free to read.
 
 ## What we publish
 
-- **Cleaning jobs and hiring**, free on both sides, in 136 markets and 19 currencies.
-  Start at [www.cqdnewgen.ai](https://www.cqdnewgen.ai).
-- **State of Cleaning**, our open data report on the global cleaning sector.
+- **CQD Intelligence**, a live feed of real commercial cleaning contracts and
+  tenders, with contract values and renewal dates.
+  See [Intelligence](https://www.cqdnewgen.ai/intelligence).
+- **State of Cleaning**, our open data report on the commercial cleaning sector.
   Read it at [State of Cleaning](https://www.cqdnewgen.ai/state-of-cleaning).
 - **Cleaning rates**, open reference pricing data by market.
   See [Cleaning rates](https://www.cqdnewgen.ai/cleaning-rates).
@@ -41,14 +43,16 @@ Each directory listing follows a simple shape.
   "name": "Example Cleaning Co",
   "city": "London",
   "country": "United Kingdom",
-  "services": ["domestic", "commercial", "end of tenancy"],
+  "services": ["commercial cleaning"],
   "url": "https://www.cqdnewgen.ai/directory/example-cleaning-co"
 }
 ```
 
 ## About
 
-CQD New Gen. What if you only need a Plan A. Free right now, both sides.
+CQD New Gen, the AI operating system for commercial cleaning contractors.
+Built and proven inside a commercial cleaning company trading since 2012.
+What if you only need a Plan A. Start free, upgrade to Pro when you are ready.
 Learn more at [www.cqdnewgen.ai](https://www.cqdnewgen.ai).
 
 ## Licence
