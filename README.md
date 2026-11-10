@@ -52,7 +52,8 @@ Each directory listing follows a simple shape.
 
 CQD New Gen, the AI operating system for commercial cleaning contractors.
 Built and proven inside a commercial cleaning company trading since 2012.
-What if you only need a Plan A. Start free, upgrade to Pro when you are ready.
+Four tools, one login. Find work, win work, run work, prove work. Free for 30
+days, then £9.99 a month, zero commission.
 Learn more at [www.cqdnewgen.ai](https://www.cqdnewgen.ai).
 
 ## Licence
