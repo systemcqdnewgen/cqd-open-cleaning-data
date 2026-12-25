@@ -1,9 +1,9 @@
 # CQD New Gen, open cleaning data
 
-CQD New Gen is the AI operating system for commercial cleaning contractors. We
-help contractors find the work, quote for it, run it and prove it, and we
-publish open, public data about the commercial cleaning sector so the whole
-industry can build on it.
+CQD New Gen is an AI tool suite and consultancy for commercial cleaning
+contractors. We help contractors quote the work, run it, prove every clean and
+run the office, and we publish open, public data about the commercial cleaning
+sector so the whole industry can build on it.
 
 Website: [www.cqdnewgen.ai](https://www.cqdnewgen.ai)
 
@@ -12,17 +12,14 @@ maintain. Everything linked here is free to read.
 
 ## What we publish
 
-- **CQD Intelligence**, a live feed of real commercial cleaning contracts and
-  tenders, with contract values and renewal dates.
-  See [Intelligence](https://www.cqdnewgen.ai/intelligence).
 - **State of Cleaning**, our open data report on the commercial cleaning sector.
   Read it at [State of Cleaning](https://www.cqdnewgen.ai/state-of-cleaning).
 - **Cleaning rates**, open reference pricing data by market.
   See [Cleaning rates](https://www.cqdnewgen.ai/cleaning-rates).
-- **Sector intelligence**, a live feed of cleaning sector signals.
-  See [Sectors](https://www.cqdnewgen.ai/sectors).
 - **Company and service directory**, structured listings across regions.
   Browse the [directory](https://www.cqdnewgen.ai/directory).
+- **Free tools**, including a RAMS and COSHH generator and an invoice generator
+  for cleaning contractors. See [the tools](https://www.cqdnewgen.ai/free-tools).
 
 ## Public data endpoints
 
@@ -50,10 +47,11 @@ Each directory listing follows a simple shape.
 
 ## About
 
-CQD New Gen, the AI operating system for commercial cleaning contractors.
-Built and proven inside a commercial cleaning company trading since 2012.
-Four tools, one login. Find work, win work, run work, prove work. Free for 30
-days, then £9.99 a month, zero commission.
+CQD New Gen, an AI tool suite and consultancy for commercial cleaning
+contractors. Built and proven inside a commercial cleaning company trading since
+2012. Quote the work, run it, prove every clean and run the office, in one login.
+Pricing is £9.99 a month for every tool, cancel any time, or £1.99 to rent a
+single tool for 24 hours. Two tools are free to use with no card. No free trial.
 Learn more at [www.cqdnewgen.ai](https://www.cqdnewgen.ai).
 
 ## Licence
